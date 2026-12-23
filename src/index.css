@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { @apply bg-white text-ink font-sans antialiased overflow-x-hidden; font-size: 1.0625rem; line-height: 1.75; }
+h1, h2, h3, h4 { @apply font-display; line-height: 1.3; }
+:focus-visible { outline: 3px solid #06B6D4; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition-duration: 0.01ms !important; } }
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-7 py-3 font-semibold transition-all duration-200; }
+  .btn-primary { @apply btn bg-royal text-white shadow-lg shadow-royal/25 hover:bg-cyan hover:text-navy; }
+  .btn-outline { @apply btn border-2 border-navy text-navy hover:bg-navy hover:text-white; }
+  .btn-light { @apply btn border-2 border-white/40 text-white hover:bg-white hover:text-navy; }
+  .container-x { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
+  .grid-bg { background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px); background-size: 48px 48px; }
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://imtiaz-computer-stationery.vercel.app/sitemap.xml
